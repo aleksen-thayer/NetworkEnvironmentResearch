@@ -1,0 +1,10 @@
+{
+    "warning_temperature": 29,
+    "warning_humidity": 60,
+    "warning_wind_speed": 18,
+    "warning_votes": 2,
+    "critical_temperature": 37,
+    "critical_humidity": 40,
+    "critical_wind_speed": 20,
+    "critical_votes": 2
+}
